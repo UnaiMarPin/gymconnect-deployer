@@ -1,0 +1,21 @@
+services:
+  app:
+    build: .
+    container_name: gymconnect_r3_app
+    working_dir: /var/www/html
+    volumes:
+      - .:/var/www/html
+    ports:
+      - "8000:8000"
+    command: php -S 0.0.0.0:8000 -t public public/index.php
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    container_name: gymconnect_r3_db
+    environment:
+      MYSQL_DATABASE: gymconnect_r3
+      MYSQL_ROOT_PASSWORD: 1234
+    ports:
+      - "3307:3306"
