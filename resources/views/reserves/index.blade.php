@@ -127,3 +127,6 @@
     </div>
 </body>
 </html>
+<footer style="margin-top: 2rem; text-align: center; color: #64748b;">
+    Desplegado automáticamente con Deployer por Unai Martínez Pinteño
+</footer>
